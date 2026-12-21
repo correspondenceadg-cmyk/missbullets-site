@@ -14,11 +14,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+  @font-face{font-family:"Gista Danes"; src:url("fonts/gista_danes.ttf") format("truetype"); font-display:swap}
+  @font-face{font-family:"Love Light"; src:url("fonts/love_light_regular.ttf") format("truetype"); font-display:swap}
   :root{
     --bg:#f8c5eb; --ink:#111; --ink-soft:#3a2a36; --line:rgba(0,0,0,.16);
     --panel:rgba(255,255,255,.42);
-    --serif:"Cormorant", Georgia, "Times New Roman", serif;
-    --sans:ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --serif:"Gista Danes", "Cormorant", Georgia, "Times New Roman", serif;
+    --sans:"Love Light", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    interpolate-size:allow-keywords;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -108,6 +111,42 @@
   footer{padding:34px 0 48px; border-top:1px solid var(--line); font-size:.9rem; display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:space-between; align-items:center}
   footer a{text-decoration:none; border-bottom:1px solid var(--line)}
 
+  /* FAQ: exclusive accordion, details/summary, animated */
+  #faq{counter-reset:fq}
+  #faq ul.plain{margin:14px 0 0; padding-left:20px; color:var(--ink-soft)}
+  .faq-list{margin:30px 0 0; border-top:2px solid var(--ink)}
+  .faq-list details{border-bottom:1px solid var(--line); counter-increment:fq; position:relative}
+  .faq-list details::before{content:""; position:absolute; left:-1px; top:14px; bottom:14px; width:3px;
+    background:var(--ink); transform:scaleY(0); transform-origin:50% 0;
+    transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+  .faq-list details[open]::before{transform:scaleY(1)}
+  .faq-list summary{list-style:none; cursor:pointer; position:relative; padding:18px 48px 18px 54px;
+    font-family:var(--serif); font-weight:700; font-size:1.2rem; line-height:1.25; user-select:none}
+  .faq-list summary::-webkit-details-marker{display:none}
+  .faq-list summary::before{content:counter(fq,decimal-leading-zero); position:absolute; left:10px; top:22px;
+    font-family:var(--sans); font-size:.78rem; letter-spacing:.08em; opacity:.5}
+  .faq-list summary::after{content:""; position:absolute; right:16px; top:50%; width:10px; height:10px;
+    border-right:2px solid var(--ink); border-bottom:2px solid var(--ink);
+    transform:translateY(-70%) rotate(45deg); transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .faq-list details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+  .faq-list summary:hover{background:linear-gradient(90deg, var(--panel), transparent)}
+  .faq-list details::details-content{block-size:0; overflow:hidden; content-visibility:hidden;
+    transition:block-size .5s cubic-bezier(.2,.8,.2,1), content-visibility .5s allow-discrete}
+  .faq-list details[open]::details-content{block-size:auto; content-visibility:visible}
+  .faq-a{position:relative; padding:0 48px 18px 54px; color:var(--ink-soft)}
+  .faq-a p{margin:0 0 10px}
+  .faq-a p:last-child{margin-bottom:0}
+  .faq-a a{border-bottom:1px solid var(--line)}
+  .faq-a::after{content:""; position:absolute; left:0; right:0; top:0; height:2px; opacity:0; pointer-events:none;
+    background:linear-gradient(90deg, transparent, var(--ink), transparent)}
+  .faq-list details[open] .faq-a::after{animation:faqScan .75s ease both}
+  .faq-list details[open] .faq-a p{animation:faqIn .5s cubic-bezier(.2,.8,.2,1) both}
+  .faq-list details[open] .faq-a p:nth-child(2){animation-delay:.08s}
+  .faq-list details[open] .faq-a p:nth-child(3){animation-delay:.16s}
+  .faq-list details[open] .faq-a p:nth-child(4){animation-delay:.24s}
+  @keyframes faqIn{from{opacity:0; transform:translateY(7px)} to{opacity:1; transform:none}}
+  @keyframes faqScan{0%{top:0; opacity:1} 100%{top:100%; opacity:0}}
+
   @media (max-width:820px){
     .facts{grid-template-columns:1fr}
     .cards{grid-template-columns:1fr; gap:38px}
@@ -115,6 +154,7 @@
     .step{grid-template-columns:44px 1fr; gap:14px}
   }
   @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation:none!important}
     *{transition:none!important; scroll-behavior:auto!important}
   }
 </style>
@@ -280,6 +320,69 @@
           <a class="btn solid" href="mailto:correspondenceadg@gmail.com?subject=Miss%20Bullets%20beta&body=Hi%2C%20I%27d%20like%20to%20beta%20test%20Miss%20Bullets.%0A%0APhone%3A%20%0AAndroid%20version%3A%20">Email to join the beta</a>
           <a class="btn note" href="mailto:correspondenceadg@gmail.com?subject=Miss%20Bullets%20question">Ask a question</a>
         </div>
+      </div>
+    </section>
+    <section id="faq">
+      <h2>FAQ</h2>
+      <p class="sub">Ever since FOSTA/SESTA, resources have become incredibly scarce. When we do have one and lose it, it hits that much harder. My aim is to make sure at least one resource stays available, in the hands of the community it was built for.</p>
+      <p class="sub">Miss Bullets is a user-driven platform, built, moderated and marketed by and for the community that uses it. There is also a forum where you can discuss, explain, or just shoot the sh*t.</p>
+      <div class="faq-list">
+        <details name="faq" open>
+          <summary>What does Miss Bullets actually do?</summary>
+          <div class="faq-a"><p>It's a companion dialer that identifies numbers calling in, or by lookup in the local database. It reveals line type, area, and possibly the name behind the number, depending on the reports filed. It comes with a pre-bundled list of spam callers, and the community database is free without sign-up.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Does it replace my phone app?</summary>
+          <div class="faq-a"><p>No. It's a companion app: it runs alongside your regular phone app and helps identify callers.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Do I need an account?</summary>
+          <div class="faq-a"><p>No. No sign up is required, and all activity is anonymous by default. Sign up, or don't, you get the same access either way.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Why are you doing this when there are other options available?</summary>
+          <div class="faq-a"><p>First and foremost, safety shouldn't be behind a paywall, and you should never have to compromise discretion for safety. All alternatives currently on the market harvest data, store and sell it, or require payment. I'm doing this because no one else is, or no one else will, and I can.</p></div>
+        </details>
+        <details name="faq">
+          <summary>What happens to my contacts when I allow the app permission?</summary>
+          <div class="faq-a"><p>They are integrated into the app locally, and only locally. They never leave your phone, nor do your call logs, blocklist or lookups. The only things that leave your phone are the reports you submit, and only when you submit them, plus any forum posts or replies. All of that can be done anonymously.</p></div>
+        </details>
+        <details name="faq">
+          <summary>How much does it cost?</summary>
+          <div class="faq-a"><p>It's 100% free, and it always will be. We do survive on donations though, so <a href="mailto:correspondenceadg@gmail.com?subject=Miss%20Bullets%20donation">email us</a> if you'd like to help.</p></div>
+        </details>
+        <details name="faq">
+          <summary>How do I know it's secure?</summary>
+          <div class="faq-a"><p>If you're a programmer, a pentester or a computer science nerd, message me and we can talk about you looking at the source code directly. For everyone else, <a href="mailto:correspondenceadg@gmail.com?subject=Miss%20Bullets%20policy">email us</a> for the EULA and privacy policy. Two things we refuse to compromise on: safety and discretion. There are multiple layers of security, from rate limits to encryption on everything the app does and has.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Who is this for?</summary>
+          <div class="faq-a"><p>This is for everyone, but it's ideal for online dating, femmes wanting to report harassment, and anyone who doesn't want their time wasted.</p></div>
+        </details>
+        <details name="faq">
+          <summary>If you're just one person, how will you keep up with moderating?</summary>
+          <div class="faq-a"><p>Fortunately, I'm not alone. We already have several moderators on board to keep the community safe and non-toxic. We also don't allow image uploads of any kind, which cuts the moderation load and makes sure our pledge of safety and discretion is never violated, even accidentally.</p></div>
+        </details>
+        <details name="faq">
+          <summary>What does it take to sign up?</summary>
+          <div class="faq-a"><p>Nothing at all. Download the APK or AAB and you can start submitting reports right away. There are rate limits, though: each number can only be reported up to four times total, so don't squander it.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Why should I trust you?</summary>
+          <div class="faq-a"><p>You shouldn't. That said, if you're asking why I even care about the community: it's because I'm part of it. My partner is part of it. We know firsthand how hard it is to find a reliable platform, never mind one that's free, and especially one that doesn't harvest, store and sell your data.</p><p>You shouldn't have to trust faceless corporations to be discreet with sensitive data.</p></div>
+        </details>
+        <details name="faq">
+          <summary>What Android version do I need?</summary>
+          <div class="faq-a"><p>Any Android version 8.0+ should run the app just fine.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Is it available on iPhone?</summary>
+          <div class="faq-a"><p>Not yet, I'm sorry. If you're interested in contributing, <a href="mailto:correspondenceadg@gmail.com?subject=Miss%20Bullets%20iPhone">email me</a> and we can discuss getting that done.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Why "Miss Bullets"?</summary>
+          <div class="faq-a"><p>It started when I realized a certain Mr. (iykyk) was slacking on the job. He's been deprecated and fully abandoned since 2024, which is a major security risk. Not only that, he's been bought out by a major corporation and his database is easily handed over to exactly the groups you don't want to have it, whether he intends it or not.</p><p>So I thought to myself, "wow, I'm glad I found this out. I really dodged a bullet... missed a bullet... Miss Bullets? Let Miss Bullets help you Miss Bullets! God, that's cheesy. I love it."</p><p>Then I got started. I already had a background in backend and frontend software engineering, and Kotlin wasn't hard for me to understand. I'm proud of it, honestly, and I hope you'll join me and my friends on this journey.</p></div>
+        </details>
       </div>
     </section>
   </div>
