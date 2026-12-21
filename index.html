@@ -38,9 +38,8 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth; background:var(--bg)}
-  body{margin:0; background:linear-gradient(45deg,#070707 0%,#1a1405 25%,#46350a 50%,#7a5f15 75%,#9c7b22 100%);
+  body{margin:0; background:linear-gradient(45deg,#000 0%,#080701 24%,#241b06 42%,#5e480f 60%,#8a6c1a 74%,#b6963f 84%,#8a6c1a 90%,#3a2d0b 100%) fixed;
     -webkit-background-clip:text; background-clip:text; color:transparent;
-    text-shadow:2px 1.5px 0 rgba(0,0,0,.2);
     font:17px/1.6 var(--sans); -webkit-font-smoothing:antialiased}
   body *{-webkit-text-fill-color:transparent}
   .statement *, .btn.solid, .callcard *, .nav-cta:hover, .copy-mail:hover{-webkit-text-fill-color:currentColor}
@@ -292,7 +291,7 @@
     }
   }
 
-  .nav .brand, .nav .nav-cta{-webkit-text-fill-color:var(--ink); text-shadow:none}
+  .nav .brand, .nav .nav-cta{-webkit-text-fill-color:var(--ink)}
   .nav .nav-cta:hover{-webkit-text-fill-color:var(--bg)}
   .statement .statement-h2{font-family:var(--serif); font-weight:400; font-size:clamp(1.9rem,4vw,2.8rem); line-height:1.08; margin:0 0 18px; color:var(--bg)}
   .statement .statement-h3{font-family:var(--sans); font-size:1.25rem; letter-spacing:.02em; text-transform:uppercase; font-weight:700; margin:0 0 10px; opacity:.9; color:var(--bg)}
@@ -572,7 +571,7 @@
             <div id="demo-card" class="callcard" aria-live="polite" hidden>
               <div class="cc-top"><span class="cc-num" id="cc-num"></span><span class="cc-badge" id="cc-verdict"></span></div>
               <div class="cc-meta" id="cc-meta"></div>
-              <p class="cc-note">Demo only. Nothing leaves this page.</p>
+              <p class="cc-note">Demonstration only. Not real data, and not drawn from the actual database.</p>
             </div>
           </div>
         </details>
