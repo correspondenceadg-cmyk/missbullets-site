@@ -5,9 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Miss Bullets — Community call screening for Android</title>
 <meta name="description" content="A free caller-ID app that doesn't harvest your data: community-reported spam, scam and danger numbers, on-device call screening, and no ads or tracking.">
-<meta property="og:title" content="Miss Bullets — SCAM/SPAM/DANGER Caller-ID App">
+<link rel="canonical" href="https://correspondenceadg-cmyk.github.io/missbullets-site/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Miss Bullets — Community call screening for Android">
 <meta property="og:description" content="A free caller-ID app that doesn't harvest your data and allows community reporting and interaction.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://correspondenceadg-cmyk.github.io/missbullets-site/">
+<meta property="og:site_name" content="Miss Bullets">
+<meta property="og:image" content="https://correspondenceadg-cmyk.github.io/missbullets-site/img/hero4.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Miss Bullets — Community call screening for Android">
+<meta name="twitter:description" content="A free caller-ID app that doesn't harvest your data. Community-reported spam, scam and danger numbers. No ads, no tracking.">
+<meta name="twitter:image" content="https://correspondenceadg-cmyk.github.io/missbullets-site/img/hero4.jpg">
 <meta name="theme-color" content="#f8c5eb">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f8c5eb'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23000' text-anchor='middle'%3EMB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -188,7 +197,7 @@
   .shot{margin:0}
   .shot img{width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:16px}
   .shot.single{max-width:420px; margin:26px auto 0}
-  .missed{font-family:"Gista Danes", Georgia, serif; font-size:1.12rem; margin:10px 0 0}
+  .missed{font-family:"Gista Danes", Georgia, serif; font-size:1.68rem; margin:10px 0 0}
   .missed b{font-family:"Telemachus", Georgia, serif; font-weight:400; font-size:1.18em; letter-spacing:.04em}
   .flow{margin:26px 0 4px}
   .flow svg{display:block; width:100%; height:auto; overflow:visible}
@@ -206,6 +215,14 @@
   .btn:hover::after{animation:stamp .3s steps(3,end) both}
   @keyframes stamp{0%{opacity:.16; transform:scale(1.05) rotate(-.4deg)} 55%{opacity:.09; transform:scale(.99)} 100%{opacity:0; transform:scale(1)}}
 
+  .noscript{font-family:var(--sans); font-size:.9rem; text-align:center; padding:8px 16px; border-bottom:1px solid var(--line)}
+  .copy-mail{margin-left:8px; font:inherit; font-size:.78rem; background:none; color:var(--ink); border:1px solid var(--ink); border-radius:999px; padding:3px 10px; cursor:pointer}
+  .copy-mail:hover{background:var(--ink); color:var(--bg)}
+  .legal-doc{content-visibility:auto; contain-intrinsic-size:auto 900px}
+  @media (prefers-reduced-motion: no-preference){
+    ::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+  }
+
   @media (max-width:820px){
     .facts{grid-template-columns:1fr}
     .cards{grid-template-columns:1fr; gap:38px}
@@ -217,12 +234,15 @@
     *{transition:none!important; scroll-behavior:auto!important}
   }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Miss Bullets", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 8.0+", "description": "A free, community-driven call-screening app for Android. Look up unknown numbers, see community reports, and block scams, spam and dangerous callers.", "url": "https://correspondenceadg-cmyk.github.io/missbullets-site/", "image": "https://correspondenceadg-cmyk.github.io/missbullets-site/img/hero4.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Sentry Protocol Solutions LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Miss Bullets actually do?", "acceptedAnswer": {"@type": "Answer", "text": "It's a companion dialer that identifies numbers calling in, or by lookup in the local database. It reveals line type, area, and possibly the name behind the number, depending on the reports filed. It comes with a pre-bundled list of spam callers, and the community database is free without sign-up."}}, {"@type": "Question", "name": "Does it replace my phone app?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's a companion app: it runs alongside your regular phone app and helps identify callers."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. No sign up is required, and all activity is anonymous by default. Sign up, or don't, you get the same access either way."}}, {"@type": "Question", "name": "Why are you doing this when there are other options available?", "acceptedAnswer": {"@type": "Answer", "text": "First and foremost, safety shouldn't be behind a paywall, and you should never have to compromise discretion for safety. All alternatives currently on the market harvest data, store and sell it, or require payment. I'm doing this because no one else is, or no one else will, and I can."}}, {"@type": "Question", "name": "What happens to my contacts when I allow the app permission?", "acceptedAnswer": {"@type": "Answer", "text": "They are integrated into the app locally, and only locally. They never leave your phone, nor do your call logs, blocklist or lookups. The only things that leave your phone are the reports you submit, and only when you submit them, plus any forum posts or replies. All of that can be done anonymously."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "It's 100% free, and it always will be. We do survive on donations though, so email us if you'd like to help."}}, {"@type": "Question", "name": "How do I know it's secure?", "acceptedAnswer": {"@type": "Answer", "text": "If you're a programmer, a pentester or a computer science nerd, message me and we can talk about you looking at the source code directly. For everyone else, you can read our EULA and Privacy Policy for more information. Two things we refuse to compromise on: safety and discretion. There are multiple layers of security, from rate limits to encryption on everything the app does and has."}}, {"@type": "Question", "name": "Who is this for?", "acceptedAnswer": {"@type": "Answer", "text": "This is for everyone, but it's ideal for online dating, femmes wanting to report harassment, and anyone who doesn't want their time wasted."}}, {"@type": "Question", "name": "If you're just one person, how will you keep up with moderating?", "acceptedAnswer": {"@type": "Answer", "text": "Fortunately, I'm not alone. We already have several moderators on board to keep the community safe and non-toxic. We also don't allow image uploads of any kind, which cuts the moderation load and makes sure our pledge of safety and discretion is never violated, even accidentally."}}, {"@type": "Question", "name": "What does it take to sign up?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing at all. Download the APK or AAB and you can start submitting reports right away. There are rate limits, though: each number can only be reported up to four times total, so don't squander it."}}, {"@type": "Question", "name": "Why should I trust you?", "acceptedAnswer": {"@type": "Answer", "text": "You shouldn't. That said, if you're asking why I even care about the community: it's because I'm part of it. My partner is part of it. We know firsthand how hard it is to find a reliable platform, never mind one that's free, and especially one that doesn't harvest, store and sell your data.You shouldn't have to trust faceless corporations to be discreet with sensitive data."}}, {"@type": "Question", "name": "What Android version do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Any Android version 8.0+ should run the app just fine."}}, {"@type": "Question", "name": "Is it available on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet, I'm sorry. If you're interested in contributing, email me and we can discuss getting that done."}}, {"@type": "Question", "name": "Why \"Miss Bullets\"?", "acceptedAnswer": {"@type": "Answer", "text": "It started when I realized a certain Mr. (iykyk) was slacking on the job. He's been deprecated and fully abandoned since 2024, which is a major security risk. Not only that, he's been bought out by a major corporation and his database is easily handed over to exactly the groups you don't want to have it, whether he intends it or not.So I thought to myself, \"wow, I'm glad I found this out. I really dodged a bullet... missed a bullet... Miss Bullets? Let Miss Bullets help you Miss Bullets! God, that's f*cking cheesy. I love it.\"Then I got started. I already had a background in backend and frontend software engineering, and Kotlin wasn't hard for me to understand. I'm proud of it, honestly, and I hope you'll join me and my friends on this journey."}}]}</script>
 </head>
 <body>
 
 <canvas id="sb" aria-hidden="true"></canvas>
 <div class="scroll-progress" aria-hidden="true"></div>
 <div class="disclaimer" role="note">No Generative AI was used in the making of this project.</div>
+<noscript><div class="noscript">JavaScript is off. Everything still works; a few animations and the FAQ/Legal shortcut links need it.</div></noscript>
 
 <nav id="nav">
   <div class="nav-in">
@@ -709,7 +729,7 @@
   <div class="disclaimer bottom" role="note">No Generative AI was used in the making of this project.</div>
   <footer>
     <span>2026 Miss Bullets. All rights reserved.</span>
-    <span><a href="mailto:miss.bullets@proton.me">miss.bullets@proton.me</a></span>
+    <span><a href="mailto:miss.bullets@proton.me">miss.bullets@proton.me</a> <button class="copy-mail" type="button" data-mail="miss.bullets@proton.me">Copy email</button></span>
   </footer>
 </div>
 
@@ -731,27 +751,61 @@
     });
   });
   addEventListener('hashchange', openHash); openHash();
+
+  if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.faq-list details').forEach(function(d){
+      var sm = d.querySelector('summary');
+      if (!sm) return;
+      sm.addEventListener('click', function(e){
+        e.preventDefault();
+        document.startViewTransition(function(){ d.open = !d.open; });
+      });
+    });
+  }
+
+  document.querySelectorAll('.copy-mail').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.getAttribute('data-mail');
+      function ok(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy email'; }, 1400); }
+      function fb(){
+        var ta = document.createElement('textarea');
+        ta.value = t; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); ok(); } catch(e){}
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, fb);
+      else fb();
+    });
+  });
 })();
 
 (function(){
   var num = document.getElementById('missed-num');
   if (num) {
-    var KEY = 'mb_missed_v1', st = null, now = Date.now();
-    try { st = JSON.parse(localStorage.getItem(KEY)); } catch(e){}
-    var gap = function(){ return (16 + Math.random() * 74) * 60000; };
-    if (!st || typeof st.n !== 'number') st = { n: 4, next: now + gap() };
-    while (now >= st.next) { st.n += 1 + Math.floor(Math.random() * 4); st.next += gap(); }
-    var save = function(){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} };
-    save();
-    var show = function(){ num.textContent = (st.n < 10 ? '0' : '') + st.n; };
+    var EPOCH = Date.UTC(2026, 11, 21, 8, 0, 0);
+    function count(now){
+      var s = 0x9E3779B9 >>> 0, n = 4, t = EPOCH, i = 0;
+      function rnd(){
+        s = (s + 0x6D2B79F5) >>> 0;
+        var x = s;
+        x = Math.imul(x ^ (x >>> 15), x | 1);
+        x ^= x + Math.imul(x ^ (x >>> 7), x | 61);
+        return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+      }
+      while (i++ < 400000) {
+        var gap = (16 + rnd() * 74) * 60000;
+        var inc = 1 + Math.floor(rnd() * 4);
+        if (t + gap > now) break;
+        t += gap; n += inc;
+      }
+      return n;
+    }
+    function show(){
+      var v = count(Date.now());
+      num.textContent = (v < 10 ? '0' : '') + v;
+    }
     show();
-    (function arm(){
-      setTimeout(function(){
-        st.n += 1 + Math.floor(Math.random() * 4);
-        st.next = Date.now() + gap();
-        save(); show(); arm();
-      }, Math.max(1000, st.next - Date.now()));
-    })();
+    setInterval(show, 30000);
   }
 
   var cv = document.getElementById('sb');
@@ -759,6 +813,9 @@
     var ctx = cv.getContext('2d');
     var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     var W = 0, H = 0, G = 54, DPR = 1, raf = null, wires = [], nextSpawn = 0;
+    var SILROWS = ["........................................................", "...............................#####....................", ".............................#######....................", "............................#########...................", "...........................##########...................", "...........................###########..................", "..........................############..................", ".........................#############..................", ".........................#############..................", "........................##############..................", "........................##############..................", "........................##############..................", ".......................###############..................", ".......................###############..................", "......................################..................", "......................################..................", "............######....################..................", "...........#######...#################..................", ".........########....################...................", ".........#######.....################...................", "........###########..################...................", "........###########.#################...................", "........###########.#################...................", ".........#######....#################...................", "........########....################....................", ".........#####.....#################....................", ".........#####.....#################....................", "..........##.......#################....................", ".........###......#################.....................", ".........###.....##################.....................", "..........#########################.....................", "..........#########################.....................", "............###...###################...................", "..................####################..................", ".................#################.###..................", ".................#################..###.................", ".................#################...###...####.........", ".................################....###########........", ".................################.....###########.......", "................#################....############.......", ".................###############.....###########........", "..................##############......##########........", "....................############......##########........", ".....................##....#####.......######...........", ".....................##....###...........####...........", ".....................##.....##............###...........", ".....................###....###.........................", "......................##.....##.........................", "......................##.....###........................", "......................####....#####.....................", "......................#####....#####....................", ".....................######....######...................", ".....................######....######...................", "....................#######....#######..................", "..................#########.....########................", ".................##########.....#########...............", ".................##########.....#########...............", ".................#######..........#######...............", "..................####..............####................"];
+    var silCols = SILROWS[0].length, silRows = SILROWS.length, SIL = [];
+    for (var sy = 0; sy < silRows; sy++) for (var sx = 0; sx < silCols; sx++) if (SILROWS[sy].charAt(sx) === '#') SIL.push([sx / silCols, sy / silRows]);
     function size(){
       DPR = Math.min(devicePixelRatio || 1, 2);
       W = innerWidth; H = innerHeight;
@@ -766,8 +823,8 @@
       cv.style.width = W + 'px'; cv.style.height = H + 'px';
       ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     }
-    function dots(){
-      ctx.fillStyle = 'rgba(17,17,17,.16)';
+    function dots(fade){
+      ctx.fillStyle = 'rgba(17,17,17,' + (.16 * (1 - (fade || 0))).toFixed(3) + ')';
       for (var y = G / 2; y < H; y += G)
         for (var x = G / 2; x < W; x += G) {
           ctx.beginPath(); ctx.arc(x, y, 1.1, 0, 6.2832); ctx.fill();
@@ -782,7 +839,21 @@
     }
     function frame(ts){
       ctx.clearRect(0, 0, W, H);
-      dots();
+      var docH = document.documentElement.scrollHeight - innerHeight;
+      var p = docH > 0 ? Math.min(1, Math.max(0, scrollY / docH)) : 0;
+      var a = Math.min(1, Math.max(0, (p - .10) / .22)) * Math.min(1, Math.max(0, (.92 - p) / .16));
+      dots(.5 * a);
+      if (a > .01) {
+        var bh = Math.min(H * .64, 640), bw = bh * silCols / silRows;
+        var ox = (W - bw) / 2, oy = (H - bh) / 2;
+        var reveal = Math.min(1, Math.max(0, (p - .10) * 4));
+        ctx.fillStyle = 'rgba(17,17,17,' + (.55 * a).toFixed(3) + ')';
+        for (var k = 0; k < SIL.length; k++) {
+          var pt = SIL[k];
+          if (pt[1] > reveal) continue;
+          ctx.beginPath(); ctx.arc(ox + pt[0] * bw, oy + pt[1] * bh, 2.1, 0, 6.2832); ctx.fill();
+        }
+      }
       if (ts > nextSpawn && wires.length < 4) { spawn(ts); nextSpawn = ts + 1200 + Math.random() * 2400; }
       for (var i = wires.length - 1; i >= 0; i--) {
         var w = wires[i], p = (ts - w.born) / w.life;
@@ -800,7 +871,7 @@
       raf = requestAnimationFrame(frame);
     }
     size(); addEventListener('resize', size);
-    if (reduced) dots(); else raf = requestAnimationFrame(frame);
+    if (reduced) dots(0); else raf = requestAnimationFrame(frame);
     document.addEventListener('visibilitychange', function(){
       if (document.hidden) { if (raf) { cancelAnimationFrame(raf); raf = null; } }
       else if (!raf && !reduced) raf = requestAnimationFrame(frame);
