@@ -147,6 +147,15 @@
   @keyframes faqIn{from{opacity:0; transform:translateY(7px)} to{opacity:1; transform:none}}
   @keyframes faqScan{0%{top:0; opacity:1} 100%{top:100%; opacity:0}}
 
+  /* legal docs */
+  .faq-a.legal-doc{font-size:.92rem; line-height:1.55; padding-bottom:26px}
+  .faq-a.legal-doc h4{font-family:var(--serif); font-size:1.12rem; line-height:1.2; margin:18px 0 6px}
+  .faq-a.legal-doc h5{font-family:var(--sans); font-size:.82rem; letter-spacing:.06em; text-transform:uppercase; margin:14px 0 4px}
+  .faq-a.legal-doc ul{margin:0 0 10px 18px; padding:0}
+  .faq-a.legal-doc li{margin:0 0 4px}
+  .faq-a.legal-doc a{word-break:break-word}
+  .faq-a.legal-doc code{font-family:var(--sans); background:var(--panel); padding:1px 5px; border-radius:4px}
+
   @media (max-width:820px){
     .facts{grid-template-columns:1fr}
     .cards{grid-template-columns:1fr; gap:38px}
@@ -353,7 +362,7 @@
         </details>
         <details name="faq">
           <summary>How do I know it's secure?</summary>
-          <div class="faq-a"><p>If you're a programmer, a pentester or a computer science nerd, message me and we can talk about you looking at the source code directly. For everyone else, <a href="mailto:correspondenceadg@gmail.com?subject=Miss%20Bullets%20policy">email us</a> for the EULA and privacy policy. Two things we refuse to compromise on: safety and discretion. There are multiple layers of security, from rate limits to encryption on everything the app does and has.</p></div>
+          <div class="faq-a"><p>If you're a programmer, a pentester or a computer science nerd, message me and we can talk about you looking at the source code directly. For everyone else, you can read our <a href="#eula">EULA</a> and <a href="#privacy">Privacy Policy</a> for more information. Two things we refuse to compromise on: safety and discretion. There are multiple layers of security, from rate limits to encryption on everything the app does and has.</p></div>
         </details>
         <details name="faq">
           <summary>Who is this for?</summary>
@@ -381,7 +390,235 @@
         </details>
         <details name="faq">
           <summary>Why "Miss Bullets"?</summary>
-          <div class="faq-a"><p>It started when I realized a certain Mr. (iykyk) was slacking on the job. He's been deprecated and fully abandoned since 2024, which is a major security risk. Not only that, he's been bought out by a major corporation and his database is easily handed over to exactly the groups you don't want to have it, whether he intends it or not.</p><p>So I thought to myself, "wow, I'm glad I found this out. I really dodged a bullet... missed a bullet... Miss Bullets? Let Miss Bullets help you Miss Bullets! God, that's cheesy. I love it."</p><p>Then I got started. I already had a background in backend and frontend software engineering, and Kotlin wasn't hard for me to understand. I'm proud of it, honestly, and I hope you'll join me and my friends on this journey.</p></div>
+          <div class="faq-a"><p>It started when I realized a certain Mr. (iykyk) was slacking on the job. He's been deprecated and fully abandoned since 2024, which is a major security risk. Not only that, he's been bought out by a major corporation and his database is easily handed over to exactly the groups you don't want to have it, whether he intends it or not.</p><p>So I thought to myself, "wow, I'm glad I found this out. I really dodged a bullet... missed a bullet... Miss Bullets? Let Miss Bullets help you Miss Bullets! God, that's f*cking cheesy. I love it."</p><p>Then I got started. I already had a background in backend and frontend software engineering, and Kotlin wasn't hard for me to understand. I'm proud of it, honestly, and I hope you'll join me and my friends on this journey.</p></div>
+        </details>
+      </div>
+    </section>
+    <section id="legal">
+      <h2>Legal</h2>
+      <p class="sub">The same two documents that ship inside the app.</p>
+      <div class="faq-list">
+        <details name="legal" id="eula">
+          <summary>End User License Agreement</summary>
+          <div class="faq-a legal-doc">
+<p><strong>Effective Date: October 10, 2026</strong></p>
+<p><strong>Last Updated: October 10, 2026</strong></p>
+<p><strong>Canonical URL: <a href="https://sentryprotocol.tilda.ws/eula">https://sentryprotocol.tilda.ws/eula</a></strong></p>
+<p>This End User License Agreement (&quot;Agreement&quot;) is a legal agreement between you (&quot;you&quot; or &quot;User&quot;) and Sentry Protocol Solutions LLC (&quot;we,&quot; &quot;us,&quot; &quot;our,&quot; or &quot;Licensor&quot;) governing your use of the Miss Bullets mobile application (the &quot;App&quot;).</p>
+<p>By installing, accessing, or using the App, you agree to be bound by this Agreement. If you do not agree, do not install or use the App.</p>
+<h4>1. Eligibility</h4>
+<p>You must be at least 18 years of age to use the App. By using the App, you represent and warrant that you are 18 or older. If you are under 18, you must not install or use the App.</p>
+<p>The App is intended for users in the United States. If you access the App from outside the United States, you do so on your own initiative and are responsible for compliance with local laws.</p>
+<h4>2. License Grant</h4>
+<p>Subject to your compliance with this Agreement and payment of any applicable fees, we grant you a limited, non-exclusive, non-transferable, revocable license to install and use the App on devices you own or control, solely for your personal or internal business purposes.</p>
+<h4>3. Restrictions</h4>
+<p>You may not:</p>
+<ul>
+<li>Copy, modify, distribute, sell, lease, sublicense, or create derivative works of the App.</li>
+<li>Reverse engineer, decompile, or disassemble the App, except to the extent permitted by applicable law.</li>
+<li>Remove, alter, or obscure any copyright, trademark, or proprietary notice.</li>
+<li>Use the App to violate any law, harass any person, defame any person, or infringe any third party&#x27;s rights.</li>
+<li>Submit false, misleading, or malicious reports about phone numbers or users.</li>
+<li>Submit content that is unlawful, threatening, abusive, defamatory, obscene, or that infringes any third party&#x27;s rights.</li>
+<li>Use automated systems to access the App or its backend services in a manner that exceeds reasonable personal use.</li>
+<li>Circumvent any rate limit, quota, or access control imposed by the App.</li>
+</ul>
+<h4>4. Call Screening Disclaimer</h4>
+<p><strong>The App is a tool, not a guarantee.</strong> You acknowledge and agree that:</p>
+<ul>
+<li>The App may fail to block calls it is configured to block.</li>
+<li>The App may block calls that you would have wanted to receive.</li>
+<li>Caller identification information is drawn from third-party services and may be inaccurate.</li>
+<li>Community-reported spam data is user-submitted and unverified. We do not review, verify, or endorse any individual report.</li>
+<li>The App is not a substitute for your own judgment or for emergency services.</li>
+<li>The App should not be relied upon as your sole safety mechanism. It is one layer of protection among many.</li>
+</ul>
+<p>We are not responsible for any missed call, blocked call, unwanted call, or any consequence arising from the App&#x27;s failure to function as expected.</p>
+<h4>5. Community Content</h4>
+<p>The App includes community features: reports on phone numbers, a forum for discussion, and tools for reporting and blocking other users.</p>
+<p><strong>Your content.</strong> If you submit reports, forum threads, forum replies, or other content (&quot;User Content&quot;), you retain ownership of that content. You grant us a worldwide, perpetual, royalty-free, non-exclusive, sublicensable license to host, store, display, reproduce, modify for technical purposes (such as formatting or length limits), and moderate your User Content in connection with operating the App.</p>
+<p>You represent and warrant that you have all rights necessary to submit any User Content you provide, and that your User Content does not violate any law or any third party&#x27;s rights.</p>
+<p><strong>Our rights.</strong> We reserve the right to remove any User Content at our discretion, with or without notice, and without liability to you. We may suspend or terminate your access if we believe you have violated this Agreement.</p>
+<p><strong>No endorsement.</strong> User Content reflects the views of the user who submitted it. It does not reflect our views. We do not verify its accuracy.</p>
+<p><strong>Anonymity.</strong> The App allows anonymous posting. Anonymous content is associated with a per-install identifier as described in the Privacy Policy. You acknowledge that this identifier exists and that we retain it as described in the Privacy Policy.</p>
+<h4>6. Third-Party Services</h4>
+<p>The App integrates with third-party services to provide certain functionality:</p>
+<ul>
+<li><strong>Supabase, Inc.</strong> — hosts forum content, community reports, and account data.</li>
+<li><strong>BigDataCloud Pty Ltd</strong> — provides line-type information for phone numbers.</li>
+<li><strong>USA Caller Lookup</strong> — provides caller identification and complaint totals.</li>
+<li><strong>GitHub, Inc.</strong> — distributes App updates.</li>
+</ul>
+<p>Your use of the App is subject to the terms and privacy practices of these third parties. We are not responsible for their availability, accuracy, or conduct. For details about what data is sent to whom, see the Privacy Policy at <a href="https://sentryprotocol.tilda.ws/privacy.">https://sentryprotocol.tilda.ws/privacy.</a></p>
+<h4>7. Privacy</h4>
+<p>Your use of the App is governed by our Privacy Policy, available at <a href="https://sentryprotocol.tilda.ws/privacy,">https://sentryprotocol.tilda.ws/privacy,</a> and accessible from within the App under Settings → About → Privacy Policy. The Privacy Policy describes what data the App collects, how it is used, and with whom it is shared.</p>
+<h4>8. Account and Data Deletion</h4>
+<p>You may delete your account and associated data from within the App at any time. Deletion is immediate and irreversible.</p>
+<p>If you cannot access the App or encounter an error during deletion, you may request deletion by contacting us at any of the addresses in Section 17.</p>
+<p>Details on what is deleted and what may remain are described in the Privacy Policy.</p>
+<h4>9. Fees and Payment</h4>
+<p>The App is currently offered free of charge. If we introduce paid features, subscriptions, or one-time purchases in the future, this Agreement will be updated with pricing, payment, refund, and renewal terms before those features become available, and you will be notified as described in Section 15.</p>
+<h4>10. Updates</h4>
+<p>We may release updates to the App from time to time. Updates may modify or remove features, add new features, or change behavior. You are not obligated to install updates. If you do not install an update, older versions may become incompatible with backend services and may cease to function.</p>
+<h4>11. Disclaimer of Warranties</h4>
+<p>THE APP IS PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE,&quot; WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p>
+<p>WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, SECURE, OR FREE OF HARMFUL COMPONENTS. WE DO NOT WARRANT THAT CALL SCREENING WILL FUNCTION AS EXPECTED ON EVERY DEVICE OR WITH EVERY CARRIER. WE DO NOT WARRANT THE ACCURACY OF ANY CALLER IDENTIFICATION, SPAM CLASSIFICATION, OR COMMUNITY REPORT.</p>
+<h4>12. Limitation of Liability</h4>
+<p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL WE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, OR GOODWILL, ARISING OUT OF OR RELATED TO YOUR USE OF THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+<p>OUR TOTAL CUMULATIVE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED ONE US DOLLAR (USD $1.00).</p>
+<p>Some jurisdictions do not allow the exclusion or limitation of certain warranties or liabilities. In those jurisdictions, the above limitations apply only to the maximum extent permitted by law.</p>
+<h4>13. Indemnification</h4>
+<p>You agree to indemnify, defend, and hold harmless Sentry Protocol Solutions LLC and its officers, directors, employees, and agents from any claim, damage, loss, liability, or expense (including reasonable attorneys&#x27; fees) arising from:</p>
+<ul>
+<li>Your use of the App</li>
+<li>Any User Content you submit</li>
+<li>Your violation of this Agreement</li>
+<li>Your violation of any third party&#x27;s rights</li>
+</ul>
+<h4>14. Termination</h4>
+<p>We may suspend or terminate your license and access to the App if you violate this Agreement, if required by law, or if we discontinue the App.</p>
+<p>You may stop using the App at any time.</p>
+<p>Upon termination:</p>
+<ul>
+<li>Your license to use the App ends immediately.</li>
+<li>You must stop using the App and delete all copies from your devices.</li>
+<li>Sections 5, 11, 12, 13, 16, and 17 survive termination.</li>
+</ul>
+<h4>15. Changes to This Agreement</h4>
+<p>We may update this Agreement from time to time. If we make material changes, we will notify you within the App before the changes take effect. Continued use of the App after the effective date constitutes acceptance of the updated Agreement.</p>
+<p>The &quot;Last Updated&quot; date at the top of this document indicates when the Agreement was most recently revised.</p>
+<h4>16. Governing Law and Dispute Resolution</h4>
+<p>This Agreement is governed by the laws of the State of Illinois, United States, without regard to its conflict of laws principles.</p>
+<p>Any dispute arising out of or relating to this Agreement shall be resolved exclusively in the state or federal courts located in Illinois, and you consent to the personal jurisdiction of those courts.</p>
+<p>Nothing in this section prevents either party from seeking injunctive or equitable relief in any court of competent jurisdiction to protect its rights.</p>
+<h4>17. Contact</h4>
+<p>For questions about this Agreement:</p>
+<ul>
+<li><strong>Primary:</strong> miss.bullets@proton.me</li>
+<li><strong>Secondary:</strong> correspondenceadg@gmail.com</li>
+<li><strong>Technical:</strong> EtaoinShrdluEtaoinShrdlu@gmail.com</li>
+<li><strong>Website:</strong> <a href="https://sentryprotocol.tilda.ws">https://sentryprotocol.tilda.ws</a></li>
+</ul>
+<h4>18. Entire Agreement</h4>
+<p>This Agreement, together with the Privacy Policy, constitutes the entire agreement between you and us regarding the App and supersedes any prior agreements, understandings, or representations.</p>
+<p>If any provision of this Agreement is found to be unenforceable, that provision will be modified to the minimum extent necessary to make it enforceable, and the remaining provisions will continue in full force.</p>
+<p>Our failure to enforce any right under this Agreement is not a waiver of that right.</p>
+<p>You may not assign this Agreement. We may assign this Agreement without restriction.</p>
+          </div>
+        </details>
+        <details name="legal" id="privacy">
+          <summary>Privacy Policy</summary>
+          <div class="faq-a legal-doc">
+<p><strong>Effective Date: October 10, 2026</strong></p>
+<p><strong>Last Updated: October 23, 2026</strong></p>
+<p><strong>Canonical URL: <a href="https://sentryprotocol.tilda.ws/privacy">https://sentryprotocol.tilda.ws/privacy</a></strong></p>
+<p>Sentry Protocol Solutions LLC (&quot;we,&quot; &quot;us,&quot; &quot;our&quot;) operates the Miss Bullets mobile application (the &quot;App&quot;). This Privacy Policy explains what data we collect, how we use it, and your rights regarding that data.</p>
+<p>By installing or using the App, you agree to this Privacy Policy. If you do not agree, do not install or use the App.</p>
+<h4>1. Who We Are</h4>
+<p>The data controller responsible for your personal data is:</p>
+<p><strong>Sentry Protocol Solutions LLC</strong></p>
+<p>Website: <a href="https://sentryprotocol.tilda.ws">https://sentryprotocol.tilda.ws</a></p>
+<p>Privacy Policy: <a href="https://sentryprotocol.tilda.ws/privacy">https://sentryprotocol.tilda.ws/privacy</a></p>
+<p>Contact: see Section 12</p>
+<h4>2. Summary</h4>
+<p>Miss Bullets is designed to keep as much data as possible on your device. The short version:</p>
+<ul>
+<li>Your call history, contacts, and block list never leave your phone unless you explicitly use the Cloud Backup feature.</li>
+<li>We do not run analytics. We do not run ads. We do not track you across apps or websites.</li>
+<li>We do not collect or store your location.</li>
+<li>The only data we store on our servers is what you deliberately submit: forum posts, community reports, block list backups, and — if you choose to create one — your account.</li>
+</ul>
+<h4>3. What We Collect</h4>
+<h5>3.1 Data That Stays on Your Device</h5>
+<p>The following data is stored only in the App&#x27;s private storage on your device. It is never transmitted to our servers or to any third party:</p>
+<ul>
+<li>Call log entries read from your phone&#x27;s system call log</li>
+<li>Contact names and numbers from your phone&#x27;s address book</li>
+<li>Your block list (unless you explicitly use the Cloud Backup feature)</li>
+<li>Cached spam list and phone-number metadata</li>
+<li>App preferences and settings (including Silent Hours rules)</li>
+<li>A per-install identifier (see Section 3.3)</li>
+<li>Crash logs written locally by the App</li>
+<li>Offline queues (forum posts and reports you submit while lacking an internet connection)</li>
+</ul>
+<p>If you uninstall the App, this local data is deleted by the operating system. Local call history records stored by Miss Bullets are automatically pruned after 21 days.</p>
+<h5>3.2 Data You Submit to Our Servers</h5>
+<p>We store the following data on servers operated by Supabase, Inc.:</p>
+<p><strong>Community reports.</strong> When you file a report on a phone number, we store: the reported phone number, the report category, an optional comment, a display name, the time of submission, and a session identifier.</p>
+<p><strong>Forum content.</strong> When you post a thread or reply in the Forum tab, we store: the title, the body text, the author identifier, the time of posting, and — if you are signed in and choose to post under your username — your username.</p>
+<p><strong>Block List Backup (Optional).</strong> If you are signed in and choose to use the Cloud Backup feature in Settings, we store the phone numbers and normalized formats of your blocked numbers on our servers so you can restore them on another device. If you do not use this feature, your block list never leaves your device.</p>
+<p><strong>Account data.</strong> If you create an account, we store: your chosen username, a hashed password, a synthesized email address in the format username@missbullets.app (used only as an internal identifier — it is not a real mailbox), and your account creation timestamp.</p>
+<h5>3.3 Session Identifier</h5>
+<p>On first launch, the App generates a random identifier (a UUID) and stores it locally. This identifier is attached to community reports and forum posts you submit while signed out. It allows us to rate-limit submissions per device (to prevent spam flooding) and allow you to edit or delete your own anonymous posts within a short window.</p>
+<p>The identifier is a random string. It does not contain any information about you, your device, or your location. It is not shared with third parties. If you uninstall the App, a new identifier will be generated on reinstall.</p>
+<h4>4. What We Do Not Collect</h4>
+<p>We do not collect:</p>
+<ul>
+<li>Your name, physical address, or government identifiers</li>
+<li>Your location, either precise or approximate</li>
+<li>Your contact list (it stays on your device)</li>
+<li>Your call history (it stays on your device)</li>
+<li>Analytics, telemetry, or crash reports sent to our servers</li>
+<li>Advertising identifiers</li>
+<li>Device fingerprints</li>
+<li>Photographs or images of any kind</li>
+</ul>
+<p>We do not sell your data. We do not share your data with advertisers. We do not track you across other apps or websites.</p>
+<h4>5. Third-Party Services</h4>
+<h5>5.1 Supabase, Inc. (Data Hosting)</h5>
+<p>All server-side data — forum content, community reports, account data, and block list backups — is stored on Supabase infrastructure located in the AWS us-west-2 (Oregon, United States) region. Supabase is our data processor.</p>
+<h5>5.2 BigDataCloud (Phone Number Enrichment)</h5>
+<p>When you look up a phone number, or when the App displays enriched caller information during an incoming call, the phone number is sent to BigDataCloud Pty Ltd to retrieve line-type information (mobile, landline, VoIP, toll-free). BigDataCloud also sees the originating IP address of the request. We do not send any identifier alongside the phone number, and we do not store the query results beyond a short-lived local cache on your device.</p>
+<h5>5.3 USA Caller Lookup</h5>
+<p>For caller identification and community complaint totals, phone numbers are sent to USA Caller Lookup (usacallerlookup.com). As with BigDataCloud, the service sees the phone number and the originating IP address.</p>
+<h5>5.4 GitHub (App Distribution)</h5>
+<p>The App is distributed via GitHub Releases. When you download an update, GitHub sees your IP address and the file you requested.</p>
+<h4>6. Data Retention</h4>
+<p>| Data type | Retention |</p>
+<p>|---|---|</p>
+<p>| Community reports | Indefinite, unless you request deletion |</p>
+<p>| Forum threads and replies | Default: 48 hours after last activity. Threads marked permanent by a moderator: indefinite. |</p>
+<p>| Block List Backups | Until you delete them or delete your account. |</p>
+<p>| Account data | Until you delete your account |</p>
+<p>| Local device data | 21 days for call history. Other data until you uninstall. |</p>
+<p>| Session identifier | Until you uninstall the App |</p>
+<p>When you delete your account, we delete your profile and account record immediately. Content you previously posted may remain visible but will no longer be associated with you if you posted under your username.</p>
+<h4>7. Your Rights</h4>
+<p>Depending on where you live, you may have the following rights:</p>
+<ul>
+<li><strong>Access</strong> — request a copy of the data we hold about you</li>
+<li><strong>Correction</strong> — request that we correct inaccurate data</li>
+<li><strong>Deletion</strong> — request that we delete your data</li>
+<li><strong>Portability</strong> — request a machine-readable export of your data</li>
+<li><strong>Objection</strong> — object to processing based on legitimate interest</li>
+<li><strong>Withdrawal of consent</strong> — withdraw any consent you have given</li>
+</ul>
+<h4>8. Deleting Your Account</h4>
+<p>You can delete your account from within the App (Settings → Account → Delete Account). Deletion is immediate and irreversible.</p>
+<h4>9. Children</h4>
+<p>Miss Bullets is not intended for users under 18 years of age. We do not knowingly collect data from anyone under 18.</p>
+<h4>10. Security</h4>
+<p>We protect your data with the following measures:</p>
+<ul>
+<li>All data in transit is encrypted with TLS.</li>
+<li>Local data on your device is encrypted at rest using SQLCipher.</li>
+<li>Server-side access is restricted by row-level security policies on every table.</li>
+<li>Passwords are hashed and are never stored in plaintext.</li>
+</ul>
+<h4>11. Contact</h4>
+<p>For any privacy-related question, request, or concern:</p>
+<ul>
+<li><strong>Primary:</strong> miss.bullets@proton.me</li>
+<li><strong>Secondary:</strong> correspondenceadg@gmail.com</li>
+<li><strong>Technical:</strong> EtaoinShrdluEtaoinShrdlu@gmail.com</li>
+</ul>
+<h4>12. International Transfers</h4>
+<p>Our servers are located in the United States (AWS us-west-2). If you access the App from outside the United States, your data will be transferred to and processed in the United States.</p>
+<h4>13. Changes to This Policy</h4>
+<p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you within the App before the changes take effect.</p>
+<h4>14. Governing Law</h4>
+<p>This Privacy Policy is governed by the laws of the State of Illinois, United States, without regard to its conflict of laws principles.</p>
+          </div>
         </details>
       </div>
     </section>
@@ -400,6 +637,19 @@
   var nav=document.getElementById('nav');
   function s(){ nav.classList.toggle('stuck', scrollY>6); }
   addEventListener('scroll', s, {passive:true}); s();
+
+  function openHash(){
+    if (!location.hash) return;
+    var d = document.querySelector(location.hash);
+    if (d && d.tagName === 'DETAILS') d.open = true;
+  }
+  document.querySelectorAll('a[href="#eula"], a[href="#privacy"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var d = document.querySelector(a.getAttribute('href'));
+      if (d && d.tagName === 'DETAILS') d.open = true;
+    });
+  });
+  addEventListener('hashchange', openHash); openHash();
 })();
 </script>
 </body>
